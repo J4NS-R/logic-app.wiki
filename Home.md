@@ -51,8 +51,8 @@ Logic-app input files must have the `.logic` extension, and follow this format:
       - `symbol variant`: Changes all the operators and boolean literals to their symbol-variant equivalents. E.g. `implies` will change to `->`. 
     - `convert to`
       - `NNF`: Change each proposition to Negation Normal Form. That is, the sentence will only consist of `&` and `|` operators, and `~` operators will only appear directly next to terminals. 
-      - `CNF`: WIP
-      - `DIMACS CNF`: WIP
+      - `CNF`: Conjunctive Normal Form. I.e. NNF and `&` operators will always be logically higher than `|` operators.
+      - `DIMACS CNF`: Special kind of text file that can be read by most SAT solvers. [Simplified spec here](https://jix.github.io/varisat/manual/0.2.0/formats/dimacs.html).
 
 - Optionally, comments! Comments start with `#` and run to the end of the line.
 - The grammar is whitespace-blind, so you can place multiple propositions and commands on the same line. For obvious reasons, this is not recommended. 
