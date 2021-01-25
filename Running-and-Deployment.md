@@ -1,6 +1,6 @@
 # CLI Compiler
 
-Built on every push. Download artifact from [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3A%22Build+CLI+logic+lang+compiler%22). Run so:
+Built on every push. Download artifact from [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3ADeployment). Run so:
 
 ```sh
 java -jar logic-compiler.jar [input] [output...]
