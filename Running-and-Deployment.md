@@ -24,7 +24,13 @@ If no output file names are specified, the output is printed to `STDOUT`, with e
 
 # Web
 
-//TODO
+Also built on every push. Download the artifact from [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3ADeployment). The zip contains the following:
+- `logic-webserver.jar`: Runnable jar for serving the editor over the web.
+- `src/`: Directory containing the files to be served.
 
-**What doesn't work**
-- Heroku: Uses Java 1.8 (this project uses 11). Also, setup for a complicated project like this is even more complicated on Heroku.
+To run the webserver, ensure the `logic-compiler.jar` and its dependencies, like SAT solver binaries, are in the same dir, then:
+```sh
+java -jar logic-webserver.jar
+```
+
+By default, this serves on port 8003.
