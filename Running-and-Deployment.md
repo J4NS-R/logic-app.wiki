@@ -30,7 +30,12 @@ Also built on every push. Download the artifact from [the relevant Github Action
 
 To run the webserver, ensure the `logic-compiler.jar` and its dependencies, like SAT solver binaries, are in the same dir, then:
 ```sh
-java -jar logic-webserver.jar
+java -jar logic-webserver.jar [port]
 ```
+Will listen for HTTP connections on all interfaces (`0.0.0.0`) on the port you specify. Default is `8003`. 
 
-By default, this serves on port 8003.
+## Docker
+
+```sh
+docker run -d -p [port]:8003 koellewe/logic-app
+```
