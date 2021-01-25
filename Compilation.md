@@ -1,4 +1,4 @@
-The CI does a great job compiling the code all on its own, so if you just want to see the app in action, just download and run!
+The CI does a great job compiling the code all on its own, so if you just want to see the app in action, just [download and run](Running-and-Deployment)!
 
 If you want to compile it yourself, you can rather easily run the code in eclipse by setting up run configurations:
 
