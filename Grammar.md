@@ -2,7 +2,7 @@
 
 Logic-app input files must have the `.logic` extension, and follow this format:
 - One or more propositions. A **proposition** starts with the `prop` keyword followed by a logical sentence.
-  - A sentence can be any first-order logical expression, with terminals and operators.
+  - A sentence can be any propositional logical expression, with terminals and operators.
     - Terminals (AKA atoms) are the smallest logical unit. A terminal can either be a boolean literal or a boolean variable.
       - A boolean literal is either `T` or `F` (symbol variant) or `True` or `False` (reserved word variant). 
       - A boolean variable can be named anything you can name a Java variable. That means single letters (excluding `T` and `F`) or longer form words with optional underscores. In testing and in documentation we typically use single letters because this is the norm in logic. 
