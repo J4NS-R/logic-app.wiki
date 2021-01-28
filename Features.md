@@ -1,5 +1,3 @@
-// TODO link here from the web frontend.
-
 # SAT Solving
 
 Checks if the specified propositions are consistent. See [Wiki entry](SAT-Solving) for details.
