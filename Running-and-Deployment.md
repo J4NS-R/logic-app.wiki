@@ -24,6 +24,19 @@ If no output file names are specified, the output is printed to `STDOUT`, with e
 
 # Web
 
+Deployed here: [http://cair-gpu.cs.uct.ac.za/logic](http://cair-gpu.cs.uct.ac.za/logic) 
+*(Note: only accessible within the UCT network)*
+
+## Docker
+
+To run the website anywhere with minimal hassle, you can use docker. [Registry link](https://registry.hub.docker.com/r/koellewe/logic-app).
+
+```sh
+docker run -d -p [port]:8003 koellewe/logic-app
+```
+
+## Artifact
+
 Also built on every push. Download the artifact from [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3A%22Main+workflow%22). The zip contains the following:
 - `logic-webserver.jar`: Runnable jar for serving the editor over the web.
 - `src/`: Directory containing the files to be served.
@@ -34,8 +47,3 @@ java -jar logic-webserver.jar [port]
 ```
 Will listen for HTTP connections on all interfaces (`0.0.0.0`) on the port you specify. Default is `8003`. 
 
-## Docker
-
-```sh
-docker run -d -p [port]:8003 koellewe/logic-app
-```
