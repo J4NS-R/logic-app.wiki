@@ -1,6 +1,6 @@
 # CLI Compiler
 
-Built on every push. Download artifact from [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3A%22Main+workflow%22). Run so:
+Built on every push. Download artifact from [the releases section](https://github.com/Koellewe/logic-app/releases) or [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3A%22Main+workflow%22) (for dev builds). Run so:
 
 ```sh
 java -jar logic-compiler.jar [input] [output...]
@@ -37,7 +37,7 @@ docker run -d -p [port]:8003 koellewe/logic-app
 
 ## Artifact
 
-Also built on every push. Download the artifact from [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3A%22Main+workflow%22). The zip contains the following:
+Also built on every push. Download the artifact from [the releases section](https://github.com/Koellewe/logic-app/releases) or [the relevant Github Action](https://github.com/Koellewe/logic-app/actions?query=workflow%3A%22Main+workflow%22) (for dev builds). The zip contains the following:
 - `logic-webserver.jar`: Runnable jar for serving the editor over the web.
 - `src/`: Directory containing the files to be served.
 
